@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyWebsite - Courses</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-rose-100 text-gray-900">
+
+  <!-- NAVBAR -->
+  <header class="bg-zinc-900">
+    <div class="mx-auto w-[92%] max-w-[1100px] py-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+      <div class="text-white font-bold text-xl sm:text-lg">MyWebsite</div>
+
+      <nav class="flex justify-center gap-6 text-white font-semibold text-sm">
+        <a href="#" class="border-b-2 border-transparent hover:text-yellow-300 hover:border-yellow-300 transition">Home</a>
+        <a href="#" class="border-b-2 border-transparent hover:text-yellow-300 hover:border-yellow-300 transition">Courses</a>
+        <a href="#" class="border-b-2 border-transparent hover:text-yellow-300 hover:border-yellow-300 transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+<main class="py-8">
+  <section class="mx-auto w-[100%] max-w-[100%]">
+
+    <div class="bg-zinc-900 rounded-xl p-4 sm:p-6">
+      <h2 class="text-center text-white text-lg font-bold mb-6">Story</h2>
+
+      <!-- GRID -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+        <!-- Story 1 -->
+        <div class="hover:-translate-y-1 hover:shadow-2xl transition">
+          <img
+            class="w-full aspect-[2/3] object-cover rounded-lg" src="Battle Through the Heaven.jpg"
+          />
+          <p class="text-white mt-2 text-sm font-semibold truncate">
+            Battle Through The Heaven
+          </p>
+          <p class="text-gray-300 text-xs">Episode 185</p>
+        </div>
+
+        <!-- Story 2 -->
+        <div class="hover:-translate-y-1 hover:shadow-2xl transition">
+          <img 
+            class="w-full aspect-[2/3] object-cover rounded-lg"
+            src="Renegade Immortal.jpg">
+          <p class="text-white mt-2 text-sm font-semibold truncate">
+            Renegade Immortal
+          </p>
+          <p class="text-gray-300 text-xs">Episode 125</p>
+        </div>
+        <!-- Story 3 -->
+        <div class="hover:-translate-y-1 hover:shadow-2xl transition">
+          <img 
+            class="w-full aspect-[2/3] object-cover rounded-lg"
+            src="Soul land 2.jpg"> 
+          <p class="text-white mt-2 text-sm font-semibold truncate">
+            Soul Land 2
+          </p>
+          <p class="text-gray-300 text-xs">Episode 630</p>
+        </div>
+        <!-- Story 4 -->
+        <div class="hover:-translate-y-1 hover:shadow-2xl transition">
+          <img 
+            class="w-full aspect-[2/3] object-cover rounded-lg"
+            src="throne of seal.jpg">
+          <p class="text-white mt-2 text-sm font-semibold truncate">
+            Perfect World
+          </p>
+          <p class="text-gray-300 text-xs">Episode 240</p>
+        </div>
+        </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mx-auto w-[92%] max-w-[1100px] bg-gray-200 text-center py-3 text-sm mb-6">
+    © 2026 MyWebsite
+  </footer>
+
+</body>
+</html>
